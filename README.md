@@ -14,7 +14,7 @@
 | 同一个店铺的商品、SKU 价格库存维护 | 跨店铺的全局目录 |
 | 由「商家 AI 助手」专用 Key 鉴权（`sk_...`） | 对客导购 Agent 的 Key |
 
-> ⚠️ 如果你想做的是「让买家在你店里搜商品、加购、下单」——那是 [买家购物 MCP（mcp-docs）](https://github.com/your-org/mcp-docs) 的领域，不是本仓库。
+> ⚠️ 如果你想做的是「让买家在你店里搜商品、加购、下单」——那是 [买家购物 MCP（mcp-docs）](https://github.com/wantobuy/mcp-docs) 的领域，不是本仓库。
 
 ---
 
